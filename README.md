@@ -1,46 +1,67 @@
-# Getting Started with Create React App
+## Frontend Developer Task
+Overview
+React + TypeScript blog application with user authentication and post management.
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Features
+User registration and login with JWT
+Create, read, update, and delete posts
+Post categories (NOTICE, FREE, QNA, ETC)
+File upload for images
+Pagination and responsive design
 
-## Available Scripts
+Quick Start
+bash
+# Install dependencies
+npm install
 
-In the project directory, you can run:
+# Start development server
+npm start
+Environment Setup
+Create .env file in root directory:
 
-### `npm start`
+env
+REACT_APP_API_URL=https://front-mission.bigs.or.kr
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+#### Project Structure
+src/components/ - Reusable UI components
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+src/pages/ - Page components (Login, Posts, etc.)
 
-### `npm test`
+src/services/ - API services
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+src/context/ - React Context for state management
 
-### `npm run build`
+src/types/ - TypeScript type definitions
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### API Integration
+Authentication: /auth/signup, /auth/signin
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Boards: /boards (CRUD operations with pagination)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+All board endpoints require JWT access token
 
-### `npm run eject`
+### Usage
+Register new account or login
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+Browse posts on main page
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Create new posts with optional images
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+Edit or delete your posts
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+View post details by clicking "View"
 
-## Learn More
+### Build & Deploy
+bash
+# Production build
+npm run build
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+# Deploy build/ folder to any static host
+Notes
+Includes CORS proxy for development
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Automatic token refresh handling
+
+Responsive design for all devices
+
+Form validation and error handling
